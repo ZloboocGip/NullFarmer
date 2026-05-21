@@ -1,0 +1,4 @@
+name: NullFarmer
+version: '${project.version}'
+main: org.nooll.nullfarmer.NullFarmer
+api-version: '1.16'
